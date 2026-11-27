@@ -15,7 +15,7 @@
   <img style="100%" src="https://i.ibb.co/v6V40BxD/bn-upscayl-4x-upscayl-standard-4x-1-1.png"  />
 </div>
 
-<h1 align="left">known programming languages</h1>
+<h1 align="left">Linguaguens de programacao conhecidas</h1>
 
 <div align="left">
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=black&style=for-the-badge" height="40" alt="android logo"  />
@@ -31,7 +31,7 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=rect&height=10&section=footer&reversal=false&fontColor=FFFFFF&stroke=-&strokeWidth=0&descSize=500&descAlign=50&descAlignY=50&textBg=false&theme=default"  />
 </div>
 
-<h1 align="left">known tools</h1>
+<h1 align="left">Ferramentas conhecidas</h1>
 
 <div align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="40" alt="linux logo"  />
