@@ -1,9 +1,7 @@
-<h1 align="left">who i am?</h1>
-
-###
+<h1 align="left">Quem eu sou?</h1>
 
 <div align="left">
-  <a href="https://discord.gg/BDgfntnnVT" target="_blank">
+  <a href="https://discord.com/users/jpnj" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
   </a>
   <a href="https://www.youtube.com/@JPNJ_" target="_blank">
@@ -11,19 +9,11 @@
   </a>
 </div>
 
-###
-
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=171&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+  <img style="100%" src="https://i.ibb.co/v6V40BxD/bn-upscayl-4x-upscayl-standard-4x-1-1.png"  />
 </div>
 
-###
-
-<br clear="both">
-
 <h1 align="left">known programming languages</h1>
-
-###
 
 <div align="left">
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=black&style=for-the-badge" height="40" alt="android logo"  />
@@ -37,21 +27,11 @@
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="40" alt="github logo"  />
 </div>
 
-###
-
-<br clear="both">
-
 <div>
   <img style="100%" src="https://capsule-render.vercel.app/api?type=rect&height=10&section=footer&reversal=false&fontColor=FFFFFF&stroke=-&strokeWidth=0&descSize=500&descAlign=50&descAlignY=50&textBg=false&theme=default"  />
 </div>
 
-###
-
 <h1 align="left">known tools</h1>
-
-###
-
-<br clear="both">
 
 <div align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="40" alt="linux logo"  />
